@@ -1,6 +1,5 @@
 export default function Konyv(props){
     function kosarba(){
-        console.log(props.index)
         props.kosarbafv(props.index)
     }
     return(
